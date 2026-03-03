@@ -1,0 +1,32 @@
+﻿﻿services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: sccauth-postgres
+    environment:
+      POSTGRES_DB: sccauth_db
+      POSTGRES_USER: sccauth_user
+      POSTGRES_PASSWORD: sccauth_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./SccAuth.Domain/Resources/Database:/docker-entrypoint-initdb.d
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sccauth_user -d sccauth_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  sccauth.api:
+    image: sccauth.api
+    build:
+      context: .
+      dockerfile: SccAuth.API/Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      - ConnectionStrings__DefaultConnection=Host=postgres;Database=sccauth_db;Username=sccauth_user;Password=sccauth_password
+
+volumes:
+  postgres_data:

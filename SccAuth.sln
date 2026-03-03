@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SccAuth.API", "SccAuth.API\SccAuth.API.csproj", "{7263DF5A-CC22-4A8F-9312-D4CF29CF3B38}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{1515C4EE-83D2-4C89-B6DC-ADC9ED65517D}"
+	ProjectSection(SolutionItems) = preProject
+		compose.yaml = compose.yaml
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SccAuth.Application", "SccAuth.Application\SccAuth.Application.csproj", "{95FDBE10-1CD2-49BF-8262-53FCC5345703}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SccAuth.Domain", "SccAuth.Domain\SccAuth.Domain.csproj", "{EDC0B89E-293D-480E-89CD-8462E57083D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SccAuth.Infrastructure", "SccAuth.Infrastructure\SccAuth.Infrastructure.csproj", "{D6F0E712-A4CC-4761-8D05-066E9A93C606}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7263DF5A-CC22-4A8F-9312-D4CF29CF3B38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7263DF5A-CC22-4A8F-9312-D4CF29CF3B38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7263DF5A-CC22-4A8F-9312-D4CF29CF3B38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7263DF5A-CC22-4A8F-9312-D4CF29CF3B38}.Release|Any CPU.Build.0 = Release|Any CPU
+		{95FDBE10-1CD2-49BF-8262-53FCC5345703}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{95FDBE10-1CD2-49BF-8262-53FCC5345703}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{95FDBE10-1CD2-49BF-8262-53FCC5345703}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{95FDBE10-1CD2-49BF-8262-53FCC5345703}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EDC0B89E-293D-480E-89CD-8462E57083D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EDC0B89E-293D-480E-89CD-8462E57083D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EDC0B89E-293D-480E-89CD-8462E57083D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EDC0B89E-293D-480E-89CD-8462E57083D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D6F0E712-A4CC-4761-8D05-066E9A93C606}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6F0E712-A4CC-4761-8D05-066E9A93C606}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6F0E712-A4CC-4761-8D05-066E9A93C606}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6F0E712-A4CC-4761-8D05-066E9A93C606}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
