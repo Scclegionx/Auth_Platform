@@ -1,8 +1,9 @@
-﻿namespace SccAuth.Domain.Entities;
+﻿﻿using SccAuth.Domain.Common;
 
-public class UserRole
+ namespace SccAuth.Domain.Entities;
+
+public class UserRole : BaseEntity
 {
-    public Guid Id { get; set; }
     public Guid UserId { get; set; }
     public Guid RoleId { get; set; }
     public DateTime AssignedAt { get; set; }

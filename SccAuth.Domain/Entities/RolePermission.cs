@@ -1,8 +1,9 @@
-﻿namespace SccAuth.Domain.Entities;
+﻿﻿using SccAuth.Domain.Common;
 
-public class RolePermission
+ namespace SccAuth.Domain.Entities;
+
+public class RolePermission : BaseEntity
 {
-    public Guid Id { get; set; }
     public Guid RoleId { get; set; }
     public Guid PermissionId { get; set; }
     public DateTime GrantedAt { get; set; }

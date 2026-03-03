@@ -1,13 +1,14 @@
-﻿namespace SccAuth.Domain.Entities;
+﻿using SccAuth.Domain.Common;
 
-public class RefreshToken
+namespace SccAuth.Domain.Entities;
+
+public class RefreshToken : BaseEntity
 {
-    public Guid Id { get; set; }
+    public Guid TokenId { get; set; }
     public Guid UserId { get; set; }
     public required string Token { get; set; }
     public required string TokenHash { get; set; }
     public DateTime ExpiresAt { get; set; }
-    public DateTime CreatedAt { get; set; }
     public DateTime? RevokedAt { get; set; }
     public string? RevokedByIp { get; set; }
     public Guid? ReplacedByToken { get; set; }
